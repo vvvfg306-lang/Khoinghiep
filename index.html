@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Trải Nghiệm Văn Hóa Vân Kiều – Pa Cô | Quảng Trị</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>🏔️ Vân Kiều - Pa Cô</h1>
+                    <p>Trải nghiệm văn hóa bản địa</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#intro">Giới Thiệu</a></li>
+                    <li><a href="#tours">Đặt Tour</a></li>
+                    <li><a href="#food">Đặt Món Ăn</a></li>
+                    <li><a href="#cart" class="cart-btn">
+                        🛒 Giỏ Hàng <span class="cart-count">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h2>Khám Phá Văn Hóa Vân Kiều – Pa Cô</h2>
+                <p>Hành trình bảo tồn văn hóa và phát triển bền vững tại Quảng Trị</p>
+                <a href="#tours" class="btn-primary">Khám Phá Ngay</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 1: Giới Thiệu -->
+    <section id="intro" class="intro-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>📜 Lời Giới Thiệu</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="intro-content">
+                <div class="intro-text">
+                    <p class="greeting">Kính thưa Ban giám khảo, quý thầy cô và các bạn!</p>
+                    
+                    <p>Văn hóa Vân Kiều – Pa Cô tại Quảng Trị đang đứng trước nguy cơ mai một. Những làn điệu dân ca, nghề thủ công truyền thống, và bản sắc văn hóa độc đáo của đồng bào đang dần phai nhạt theo thời gian.</p>
+                    
+                    <p>Nhóm chúng em xây dựng mô hình <strong>tour du lịch trải nghiệm do người dân bản địa trực tiếp tổ chức</strong>, giúp:</p>
+                    
+                    <ul class="intro-benefits">
+                        <li>✨ <strong>Bảo tồn văn hóa:</strong> Lưu giữ và phát huy giá trị văn hóa truyền thống</li>
+                        <li>💰 <strong>Tăng thu nhập:</strong> Tạo việc làm và thu nhập bền vững cho người dân</li>
+                        <li>🌱 <strong>Du lịch sinh thái:</strong> Phát triển du lịch gắn với bảo vệ môi trường</li>
+                        <li>🤝 <strong>Kết nối cộng đồng:</strong> Tạo cầu nối giữa du khách và văn hóa bản địa</li>
+                    </ul>
+                    
+                    <p class="highlight">Hãy cùng chúng em bảo tồn và lan tỏa vẻ đẹp văn hóa Vân Kiều – Pa Cô đến với mọi người!</p>
+                </div>
+                <div class="intro-image">
+                    <div class="pattern-box">
+                        <div class="culture-icons">
+                            <div class="icon-item">🏡 Nhà Sàn</div>
+                            <div class="icon-item">🎵 Nhạc Cụ</div>
+                            <div class="icon-item">🧵 Thổ Cẩm</div>
+                            <div class="icon-item">🌾 Canh Tác</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 2: Đặt Tour -->
+    <section id="tours" class="tours-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>🧭 Đặt Tour Trải Nghiệm</h2>
+                <div class="divider"></div>
+                <p>Chọn hành trình phù hợp với bạn</p>
+            </div>
+            
+            <div class="tours-grid">
+                <!-- Tour 1 Ngày -->
+                <div class="tour-card">
+                    <div class="tour-badge">Phổ biến</div>
+                    <div class="tour-image tour-1day">
+                        <div class="tour-duration">1 Ngày</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Tour 1 Ngày - Khám Phá Văn Hóa</h3>
+                        <p class="tour-desc">Trải nghiệm nhanh văn hóa bản địa trong một ngày</p>
+                        
+                        <ul class="tour-features">
+                            <li>🏘️ Tham quan bản làng truyền thống</li>
+                            <li>🍽️ Ăn trưa món ăn dân tộc đặc sắc</li>
+                            <li>🎵 Trải nghiệm nhạc cụ dân tộc</li>
+                            <li>🏡 Thăm quan nhà sàn truyền thống</li>
+                        </ul>
+                        
+                        <div class="tour-footer">
+                            <div class="tour-price">
+                                <span class="price-label">Giá:</span>
+                                <span class="price-amount">350.000đ</span>
+                                <span class="price-unit">/người</span>
+                            </div>
+                            <button class="btn-book" onclick="addTourToCart('Tour 1 Ngày', 350000, 'tour-1day')">
+                                Đặt Vé
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tour 2 Ngày 1 Đêm -->
+                <div class="tour-card featured">
+                    <div class="tour-badge premium">Đề xuất</div>
+                    <div class="tour-image tour-2d1n">
+                        <div class="tour-duration">2 Ngày 1 Đêm</div>
+                    </div>
+                    <div class="tour-content">
+                        <h3>Tour 2 Ngày 1 Đêm - Sống Cùng Bản Làng</h3>
+                        <p class="tour-desc">Hòa mình vào cuộc sống và văn hóa người Vân Kiều</p>
+                        
+                        <ul class="tour-features">
+                            <li>🏠 Ở homestay tại nhà người dân</li>
+                            <li>🧵 Học dệt thổ cẩm truyền thống</li>
+                            <li>🎊 Tham gia lễ hội văn hóa</li>
+                            <li>🌾 Lao động cùng người dân địa phương</li>
+                            <li>🍲 Nấu ăn cùng gia đình</li>
+                            <li>🎶 Học hát dân ca Vân Kiều</li>
+                        </ul>
+                        
+                        <div class="tour-footer">
+                            <div class="tour-price">
+                                <span class="price-label">Giá:</span>
+                                <span class="price-amount">700.000đ</span>
+                                <span class="price-unit">/người</span>
+                            </div>
+                            <button class="btn-book" onclick="addTourToCart('Tour 2 Ngày 1 Đêm', 700000, 'tour-2d1n')">
+                                Đặt Vé
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 3: Đặt Món Ăn -->
+    <section id="food" class="food-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>🍽️ Đặt Trước Món Ăn Truyền Thống</h2>
+                <div class="divider"></div>
+                <p>Thưởng thức hương vị núi rừng Tây Nguyên</p>
+            </div>
+            
+            <div class="food-grid">
+                <!-- Cơm Lam -->
+                <div class="food-card">
+                    <div class="food-image com-lam">
+                        <div class="food-tag">Đặc sản</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Cơm Lam</h3>
+                        <p class="food-desc">Gạo nếp nướng trong ống tre tươi, thơm ngon đặc trưng</p>
+                        <div class="food-footer">
+                            <span class="food-price">35.000đ</span>
+                            <button class="btn-add" onclick="addFoodToCart('Cơm Lam', 35000, 'com-lam')">
+                                + Thêm
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thịt Nướng Ống -->
+                <div class="food-card">
+                    <div class="food-image thit-nuong">
+                        <div class="food-tag">Hot</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Thịt Nướng Ống</h3>
+                        <p class="food-desc">Thịt lợn tẩm gia vị nướng trong ống tre, đậm đà</p>
+                        <div class="food-footer">
+                            <span class="food-price">65.000đ</span>
+                            <button class="btn-add" onclick="addFoodToCart('Thịt Nướng Ống', 65000, 'thit-nuong')">
+                                + Thêm
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Xôi Ngũ Sắc -->
+                <div class="food-card">
+                    <div class="food-image xoi-ngu-sac">
+                        <div class="food-tag">Đặc biệt</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Xôi Ngũ Sắc</h3>
+                        <p class="food-desc">5 màu truyền thống từ lá rừng tự nhiên</p>
+                        <div class="food-footer">
+                            <span class="food-price">30.000đ</span>
+                            <button class="btn-add" onclick="addFoodToCart('Xôi Ngũ Sắc', 30000, 'xoi-ngu-sac')">
+                                + Thêm
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cá Suối Nướng -->
+                <div class="food-card">
+                    <div class="food-image ca-suoi">
+                    </div>
+                    <div class="food-content">
+                        <h3>Cá Suối Nướng</h3>
+                        <p class="food-desc">Cá suối tươi nướng lá chuối, giữ nguyên hương vị</p>
+                        <div class="food-footer">
+                            <span class="food-price">55.000đ</span>
+                            <button class="btn-add" onclick="addFoodToCart('Cá Suối Nướng', 55000, 'ca-suoi')">
+                                + Thêm
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Măng Rừng Xào -->
+                <div class="food-card">
+                    <div class="food-image mang-rung">
+                    </div>
+                    <div class="food-content">
+                        <h3>Măng Rừng Xào</h3>
+                        <p class="food-desc">Măng rừng tươi xào thơm, giòn ngon tự nhiên</p>
+                        <div class="food-footer">
+                            <span class="food-price">40.000đ</span>
+                            <button class="btn-add" onclick="addFoodToCart('Măng Rừng Xào', 40000, 'mang-rung')">
+                                + Thêm
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Canh Đọt Mây -->
+                <div class="food-card">
+                    <div class="food-image canh-dot-may">
+                    </div>
+                    <div class="food-content">
+                        <h3>Canh Đọt Mây</h3>
+                        <p class="food-desc">Rau rừng đặc sản, thanh mát, bổ dưỡng</p>
+                        <div class="food-footer">
+                            <span class="food-price">25.000đ</span>
+                            <button class="btn-add" onclick="addFoodToCart('Canh Đọt Mây', 25000, 'canh-dot-may')">
+                                + Thêm
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bánh A Quát -->
+                <div class="food-card">
+                    <div class="food-image banh-a-quat">
+                    </div>
+                    <div class="food-content">
+                        <h3>Bánh A Quát</h3>
+                        <p class="food-desc">Bánh truyền thống gói lá, nhân thơm ngon</p>
+                        <div class="food-footer">
+                            <span class="food-price">20.000đ</span>
+                            <button class="btn-add" onclick="addFoodToCart('Bánh A Quát', 20000, 'banh-a-quat')">
+                                + Thêm
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần 4: Giỏ Hàng -->
+    <section id="cart" class="cart-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>🛒 Giỏ Hàng Của Bạn</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="cart-container">
+                <div id="cart-items" class="cart-items">
+                    <div class="empty-cart">
+                        <p>🛍️ Giỏ hàng trống</p>
+                        <p class="empty-desc">Hãy chọn tour hoặc món ăn để bắt đầu!</p>
+                    </div>
+                </div>
+                
+                <div class="cart-summary">
+                    <h3>Tổng Đơn Hàng</h3>
+                    <div class="summary-row">
+                        <span>Tổng sản phẩm:</span>
+                        <span id="total-items">0</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Tổng tiền:</span>
+                        <span id="total-price">0đ</span>
+                    </div>
+                    <button class="btn-confirm" onclick="confirmOrder()">
+                        ✓ Xác Nhận Đặt Hàng
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>🏔️ Tour Vân Kiều - Pa Cô</h3>
+                    <p>Bảo tồn văn hóa - Phát triển bền vững</p>
+                    <p>📍 Hướng Hóa, Quảng Trị</p>
+                    <p>📞 0123.456.789</p>
+                    <p>✉️ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d1b2bebfa5b0b2a591a7b0bfbab8b4a4fca1b0b2beffa7bf">[email&#160;protected]</a></p>
+                </div>
+                <div class="footer-social">
+                    <h4>Kết nối với chúng tôi</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Zalo</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Tour Văn Hóa Vân Kiều - Pa Cô
